@@ -1,0 +1,39 @@
+{
+  "zero_curve": [
+    {"maturity": 0.5, "rate": 0.0420},
+    {"maturity": 1.0, "rate": 0.0415},
+    {"maturity": 2.0, "rate": 0.0405},
+    {"maturity": 3.0, "rate": 0.0395},
+    {"maturity": 4.0, "rate": 0.0388},
+    {"maturity": 5.0, "rate": 0.0382},
+    {"maturity": 7.0, "rate": 0.0375},
+    {"maturity": 10.0, "rate": 0.0370}
+  ],
+  "swaption_vols": [
+    {"expiry": 1, "tenor": 1, "vol_bps": 86},
+    {"expiry": 1, "tenor": 2, "vol_bps": 85},
+    {"expiry": 1, "tenor": 3, "vol_bps": 83},
+    {"expiry": 1, "tenor": 5, "vol_bps": 81},
+    {"expiry": 2, "tenor": 1, "vol_bps": 89},
+    {"expiry": 2, "tenor": 2, "vol_bps": 87},
+    {"expiry": 2, "tenor": 3, "vol_bps": 86},
+    {"expiry": 2, "tenor": 5, "vol_bps": 84},
+    {"expiry": 3, "tenor": 1, "vol_bps": 87},
+    {"expiry": 3, "tenor": 2, "vol_bps": 86},
+    {"expiry": 3, "tenor": 3, "vol_bps": 84},
+    {"expiry": 3, "tenor": 5, "vol_bps": 82},
+    {"expiry": 5, "tenor": 1, "vol_bps": 81},
+    {"expiry": 5, "tenor": 2, "vol_bps": 80},
+    {"expiry": 5, "tenor": 3, "vol_bps": 79},
+    {"expiry": 5, "tenor": 5, "vol_bps": 77}
+  ],
+  "bermudan_spec": {
+    "notional": 100000000,
+    "type": "payer",
+    "strike": 0.04,
+    "exercise_dates": [1, 2, 3, 4],
+    "swap_end": 5,
+    "payment_frequency": "annual",
+    "compounding": "continuous"
+  }
+}

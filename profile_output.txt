@@ -1,0 +1,200 @@
+{
+  "curve": [
+    {
+      "maturity": 0.5,
+      "discount_factor": 0.9792,
+      "forward_rate": 0.041
+    },
+    {
+      "maturity": 1.0,
+      "discount_factor": 0.9593,
+      "forward_rate": 0.0395
+    },
+    {
+      "maturity": 2.0,
+      "discount_factor": 0.9222,
+      "forward_rate": 0.0375
+    },
+    {
+      "maturity": 3.0,
+      "discount_factor": 0.8883,
+      "forward_rate": 0.0367
+    },
+    {
+      "maturity": 4.0,
+      "discount_factor": 0.8562,
+      "forward_rate": 0.0358
+    },
+    {
+      "maturity": 5.0,
+      "discount_factor": 0.8261,
+      "forward_rate": 0.0358
+    },
+    {
+      "maturity": 7.0,
+      "discount_factor": 0.7691,
+      "forward_rate": 0.0358
+    },
+    {
+      "maturity": 10.0,
+      "discount_factor": 0.6907,
+      "forward_rate": 0.0358
+    }
+  ],
+  "calibration": {
+    "model": "Hull-White",
+    "parameters": {
+      "mean_reversion": 0.030127,
+      "sigma_1": 0.00851,
+      "sigma_2": 0.00932,
+      "sigma_3": 0.008814,
+      "sigma_4": 0.008131,
+      "sigma_5": 0.008109
+    }
+  },
+  "price_dollars": 1201597.22,
+  "vega": [
+    {
+      "expiry": 1,
+      "tenor": 1,
+      "vega_dollars_per_bp": 3946.1099
+    },
+    {
+      "expiry": 1,
+      "tenor": 2,
+      "vega_dollars_per_bp": 4248.0125
+    },
+    {
+      "expiry": 1,
+      "tenor": 3,
+      "vega_dollars_per_bp": 4535.7925
+    },
+    {
+      "expiry": 1,
+      "tenor": 5,
+      "vega_dollars_per_bp": 5073.0016
+    },
+    {
+      "expiry": 2,
+      "tenor": 1,
+      "vega_dollars_per_bp": -586.2796
+    },
+    {
+      "expiry": 2,
+      "tenor": 2,
+      "vega_dollars_per_bp": -201.4268
+    },
+    {
+      "expiry": 2,
+      "tenor": 3,
+      "vega_dollars_per_bp": 161.6384
+    },
+    {
+      "expiry": 2,
+      "tenor": 5,
+      "vega_dollars_per_bp": 831.3827
+    },
+    {
+      "expiry": 3,
+      "tenor": 1,
+      "vega_dollars_per_bp": -595.9313
+    },
+    {
+      "expiry": 3,
+      "tenor": 2,
+      "vega_dollars_per_bp": -217.8322
+    },
+    {
+      "expiry": 3,
+      "tenor": 3,
+      "vega_dollars_per_bp": 137.4929
+    },
+    {
+      "expiry": 3,
+      "tenor": 5,
+      "vega_dollars_per_bp": 795.3573
+    },
+    {
+      "expiry": 5,
+      "tenor": 1,
+      "vega_dollars_per_bp": -570.0482
+    },
+    {
+      "expiry": 5,
+      "tenor": 2,
+      "vega_dollars_per_bp": -216.6891
+    },
+    {
+      "expiry": 5,
+      "tenor": 3,
+      "vega_dollars_per_bp": 116.839
+    },
+    {
+      "expiry": 5,
+      "tenor": 5,
+      "vega_dollars_per_bp": 731.5824
+    }
+  ],
+  "delta": [
+    {
+      "maturity": 0.5,
+      "delta_dollars_per_bp": -0.0
+    },
+    {
+      "maturity": 1.0,
+      "delta_dollars_per_bp": -2437.621
+    },
+    {
+      "maturity": 2.0,
+      "delta_dollars_per_bp": -2181.3169
+    },
+    {
+      "maturity": 3.0,
+      "delta_dollars_per_bp": -1854.8086
+    },
+    {
+      "maturity": 4.0,
+      "delta_dollars_per_bp": -2329.8629
+    },
+    {
+      "maturity": 5.0,
+      "delta_dollars_per_bp": 23004.1011
+    },
+    {
+      "maturity": 7.0,
+      "delta_dollars_per_bp": 17.5085
+    },
+    {
+      "maturity": 10.0,
+      "delta_dollars_per_bp": 0.3311
+    }
+  ]
+}
+         63908400 function calls (63908256 primitive calls) in 37.847 seconds
+
+   Ordered by: cumulative time
+   List reduced from 228 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000   37.847   37.847 /Users/adityavardhansingh/Bermudan Swaption Pricing/solution.py:572(main)
+       25    0.001    0.000   35.818    1.433 /Users/adityavardhansingh/Bermudan Swaption Pricing/solution.py:256(calibrate)
+       25    0.001    0.000   35.818    1.433 /Users/adityavardhansingh/Bermudan Swaption Pricing/venv/lib/python3.14/site-packages/scipy/optimize/_minimize.py:54(minimize)
+       25    0.006    0.000   35.813    1.433 /Users/adityavardhansingh/Bermudan Swaption Pricing/venv/lib/python3.14/site-packages/scipy/optimize/_lbfgsb_py.py:294(_minimize_lbfgsb)
+       25    0.000    0.000   35.683    1.427 /Users/adityavardhansingh/Bermudan Swaption Pricing/solution.py:509(build_and_price)
+     4361    0.012    0.000   35.611    0.008 /Users/adityavardhansingh/Bermudan Swaption Pricing/venv/lib/python3.14/site-packages/scipy/_lib/_util.py:600(__call__)
+     4361    0.085    0.000   35.591    0.008 /Users/adityavardhansingh/Bermudan Swaption Pricing/solution.py:265(obj)
+    69776    0.197    0.000   35.474    0.001 /Users/adityavardhansingh/Bermudan Swaption Pricing/solution.py:237(hw_normal_vol)
+      630    0.002    0.000   34.336    0.055 /Users/adityavardhansingh/Bermudan Swaption Pricing/venv/lib/python3.14/site-packages/scipy/optimize/_differentiable_functions.py:409(fun_and_grad)
+    69776    1.082    0.000   32.646    0.000 /Users/adityavardhansingh/Bermudan Swaption Pricing/solution.py:181(hw_euro_swaption_price)
+      655    0.002    0.000   30.673    0.047 /Users/adityavardhansingh/Bermudan Swaption Pricing/venv/lib/python3.14/site-packages/scipy/optimize/_differentiable_functions.py:371(_update_grad)
+      623    0.004    0.000   30.671    0.049 /Users/adityavardhansingh/Bermudan Swaption Pricing/venv/lib/python3.14/site-packages/scipy/optimize/_differentiable_functions.py:35(__call__)
+      623    0.026    0.000   30.666    0.049 /Users/adityavardhansingh/Bermudan Swaption Pricing/venv/lib/python3.14/site-packages/scipy/optimize/_numdiff.py:278(approx_derivative)
+      623    0.021    0.000   30.595    0.049 /Users/adityavardhansingh/Bermudan Swaption Pricing/venv/lib/python3.14/site-packages/scipy/optimize/_numdiff.py:663(_dense_difference)
+     3738    0.015    0.000   30.561    0.008 /Users/adityavardhansingh/Bermudan Swaption Pricing/venv/lib/python3.14/site-packages/scipy/optimize/_numdiff.py:871(__call__)
+        1    0.000    0.000   27.421   27.421 /Users/adityavardhansingh/Bermudan Swaption Pricing/solution.py:533(calc_vega)
+   383768    6.185    0.000   20.648    0.000 /Users/adityavardhansingh/Bermudan Swaption Pricing/venv/lib/python3.14/site-packages/scipy/stats/_distn_infrastructure.py:2132(cdf)
+        1    0.000    0.000    8.183    8.183 /Users/adityavardhansingh/Bermudan Swaption Pricing/solution.py:550(calc_delta)
+   383768    1.369    0.000    7.939    0.000 /Users/adityavardhansingh/Bermudan Swaption Pricing/venv/lib/python3.14/site-packages/scipy/stats/_distn_infrastructure.py:612(argsreduce)
+   235522    0.463    0.000    6.655    0.000 /Users/adityavardhansingh/Bermudan Swaption Pricing/solution.py:144(lnA)
+
+
